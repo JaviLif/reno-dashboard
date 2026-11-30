@@ -119,7 +119,7 @@
     {
       "id": 334,
       "phaseId": 31,
-      "categoryId": null,
+      "categoryId": 4,
       "name": "Isolation Dak Buiten",
       "description": "",
       "link": "",
@@ -141,7 +141,7 @@
       ],
       "orders": [],
       "documents": [],
-      "updatedAt": 1795817119306,
+      "updatedAt": 1796075134726,
       "changelog": [
         {
           "ts": 1795817119306,
@@ -8535,7 +8535,7 @@
   },
   "nextCategoryId": 13,
   "nextDocId": 20,
-  "_savedAt": 1796075126812,
+  "_savedAt": 1796075134726,
   "nextOrderId": 137,
   "nextQuoteId": 228,
   "nextItemId": 340,
