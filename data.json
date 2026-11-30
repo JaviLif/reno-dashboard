@@ -55,6 +55,22 @@
   "originalBudgetImportedV1": true,
   "items": [
     {
+      "id": 338,
+      "phaseId": 60,
+      "categoryId": null,
+      "name": "",
+      "description": "",
+      "link": "",
+      "qty": 1,
+      "unit": "",
+      "notes": "",
+      "quotes": [],
+      "orders": [],
+      "documents": [],
+      "updatedAt": 1796074979896,
+      "status": "not-ordered"
+    },
+    {
       "id": 337,
       "phaseId": 60,
       "categoryId": null,
@@ -67,7 +83,8 @@
       "quotes": [],
       "orders": [],
       "documents": [],
-      "updatedAt": 1796074977526
+      "updatedAt": 1796074977526,
+      "status": "not-ordered"
     },
     {
       "id": 336,
@@ -82,7 +99,8 @@
       "quotes": [],
       "orders": [],
       "documents": [],
-      "updatedAt": 1796074974276
+      "updatedAt": 1796074974276,
+      "status": "not-ordered"
     },
     {
       "id": 335,
@@ -102,7 +120,9 @@
           "date": "",
           "notes": "",
           "chosen": true,
-          "link": "https://sonoff.tech/en-nl/pages/user-manual"
+          "link": "https://sonoff.tech/en-nl/pages/user-manual",
+          "documents": [],
+          "name": ""
         }
       ],
       "orders": [
@@ -120,7 +140,8 @@
           "qtyReturned": 0,
           "returnDate": "",
           "returnReason": "",
-          "notes": ""
+          "notes": "",
+          "documents": []
         }
       ],
       "documents": [],
@@ -140,7 +161,8 @@
           "oldBudget": 0,
           "newBudget": 742.79
         }
-      ]
+      ],
+      "status": "ordered"
     },
     {
       "id": 334,
@@ -8577,10 +8599,10 @@
   },
   "nextCategoryId": 13,
   "nextDocId": 20,
-  "_savedAt": 1796074977526,
+  "_savedAt": 1796074979896,
   "nextOrderId": 137,
   "nextQuoteId": 228,
-  "nextItemId": 338,
+  "nextItemId": 339,
   "_version": "dashboard-v1",
   "phases": [
     {
