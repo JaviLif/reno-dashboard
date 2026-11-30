@@ -58,7 +58,7 @@
       "id": 335,
       "phaseId": 32,
       "categoryId": null,
-      "name": "",
+      "name": "Switches and Plugs",
       "description": "",
       "link": "",
       "qty": 1,
@@ -67,7 +67,7 @@
       "quotes": [],
       "orders": [],
       "documents": [],
-      "updatedAt": 1796074388968
+      "updatedAt": 1796074403193
     },
     {
       "id": 334,
@@ -8504,7 +8504,7 @@
   },
   "nextCategoryId": 13,
   "nextDocId": 20,
-  "_savedAt": 1796074388968,
+  "_savedAt": 1796074403193,
   "nextOrderId": 136,
   "nextQuoteId": 227,
   "nextItemId": 336,
