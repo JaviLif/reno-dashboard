@@ -55,6 +55,21 @@
   "originalBudgetImportedV1": true,
   "items": [
     {
+      "id": 335,
+      "phaseId": 32,
+      "categoryId": null,
+      "name": "",
+      "description": "",
+      "link": "",
+      "qty": 1,
+      "unit": "",
+      "notes": "",
+      "quotes": [],
+      "orders": [],
+      "documents": [],
+      "updatedAt": 1796074388968
+    },
+    {
       "id": 334,
       "phaseId": 31,
       "categoryId": null,
@@ -71,7 +86,10 @@
           "unitPrice": 10000,
           "date": "",
           "notes": "",
-          "chosen": true
+          "chosen": true,
+          "documents": [],
+          "link": "",
+          "name": ""
         }
       ],
       "orders": [],
@@ -85,7 +103,8 @@
           "oldBudget": 0,
           "newBudget": 10000
         }
-      ]
+      ],
+      "status": "not-ordered"
     },
     {
       "id": 333,
@@ -104,7 +123,10 @@
           "unitPrice": -10000,
           "date": "",
           "notes": "",
-          "chosen": true
+          "chosen": true,
+          "documents": [],
+          "link": "",
+          "name": ""
         }
       ],
       "orders": [],
@@ -118,7 +140,8 @@
           "oldBudget": 0,
           "newBudget": -10000
         }
-      ]
+      ],
+      "status": "not-ordered"
     },
     {
       "id": 331,
@@ -8481,10 +8504,10 @@
   },
   "nextCategoryId": 13,
   "nextDocId": 20,
-  "_savedAt": 1795817119306,
+  "_savedAt": 1796074388968,
   "nextOrderId": 136,
   "nextQuoteId": 227,
-  "nextItemId": 335,
+  "nextItemId": 336,
   "_version": "dashboard-v1",
   "phases": [
     {
