@@ -652,7 +652,7 @@
     {
       "id": 324,
       "phaseId": 81,
-      "categoryId": null,
+      "categoryId": 12,
       "name": "Heater",
       "description": "Hornbach",
       "link": "",
@@ -692,7 +692,7 @@
         }
       ],
       "documents": [],
-      "updatedAt": 1795516981970,
+      "updatedAt": 1796075261347,
       "changelog": [
         {
           "ts": 1794838913842,
@@ -8438,7 +8438,7 @@
   },
   "nextCategoryId": 13,
   "nextDocId": 20,
-  "_savedAt": 1796075255309,
+  "_savedAt": 1796075261347,
   "nextOrderId": 137,
   "nextQuoteId": 228,
   "nextItemId": 340,
