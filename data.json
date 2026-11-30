@@ -323,7 +323,7 @@
     {
       "id": 329,
       "phaseId": 67,
-      "categoryId": null,
+      "categoryId": 8,
       "name": "Airless Paint Sprayer",
       "description": "",
       "link": "",
@@ -362,7 +362,7 @@
         }
       ],
       "documents": [],
-      "updatedAt": 1796075216211,
+      "updatedAt": 1796075219543,
       "changelog": [
         {
           "ts": 1795517405770,
@@ -8437,7 +8437,7 @@
   },
   "nextCategoryId": 13,
   "nextDocId": 20,
-  "_savedAt": 1796075216211,
+  "_savedAt": 1796075219543,
   "nextOrderId": 137,
   "nextQuoteId": 228,
   "nextItemId": 340,
