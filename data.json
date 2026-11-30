@@ -59,7 +59,7 @@
       "phaseId": 32,
       "categoryId": null,
       "name": "Switches and Plugs",
-      "description": "",
+      "description": "Sonoff",
       "link": "",
       "qty": 1,
       "unit": "",
@@ -67,7 +67,7 @@
       "quotes": [],
       "orders": [],
       "documents": [],
-      "updatedAt": 1796074403193
+      "updatedAt": 1796074406576
     },
     {
       "id": 334,
@@ -8504,7 +8504,7 @@
   },
   "nextCategoryId": 13,
   "nextDocId": 20,
-  "_savedAt": 1796074403193,
+  "_savedAt": 1796074406576,
   "nextOrderId": 136,
   "nextQuoteId": 227,
   "nextItemId": 336,
