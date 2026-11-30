@@ -1072,7 +1072,7 @@
     {
       "id": 313,
       "phaseId": 67,
-      "categoryId": null,
+      "categoryId": 3,
       "name": "Materials",
       "description": "Hornbach",
       "link": "",
@@ -1119,7 +1119,7 @@
         }
       ],
       "documents": [],
-      "updatedAt": 1794838833173,
+      "updatedAt": 1796075207115,
       "status": "delivered",
       "changelog": [
         {
@@ -8437,7 +8437,7 @@
   },
   "nextCategoryId": 13,
   "nextDocId": 20,
-  "_savedAt": 1796075201108,
+  "_savedAt": 1796075207115,
   "nextOrderId": 137,
   "nextQuoteId": 228,
   "nextItemId": 340,
