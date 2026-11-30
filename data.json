@@ -920,22 +920,6 @@
       "status": "not-ordered"
     },
     {
-      "id": 320,
-      "phaseId": 60,
-      "categoryId": null,
-      "name": "",
-      "description": "",
-      "link": "",
-      "qty": 1,
-      "unit": "",
-      "notes": "",
-      "quotes": [],
-      "orders": [],
-      "documents": [],
-      "updatedAt": 1794408847492,
-      "status": "not-ordered"
-    },
-    {
       "id": 317,
       "phaseId": 65,
       "categoryId": null,
@@ -8599,7 +8583,7 @@
   },
   "nextCategoryId": 13,
   "nextDocId": 20,
-  "_savedAt": 1796075012844,
+  "_savedAt": 1796075110882,
   "nextOrderId": 137,
   "nextQuoteId": 228,
   "nextItemId": 340,
