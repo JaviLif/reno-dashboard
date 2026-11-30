@@ -71,7 +71,8 @@
           "unitPrice": 742.79,
           "date": "",
           "notes": "",
-          "chosen": true
+          "chosen": true,
+          "link": "https://sonoff.tech/en-nl/pages/user-manual"
         }
       ],
       "orders": [
@@ -93,7 +94,7 @@
         }
       ],
       "documents": [],
-      "updatedAt": 1796074419737,
+      "updatedAt": 1796074601107,
       "changelog": [
         {
           "ts": 1796074419737,
@@ -8546,7 +8547,7 @@
   },
   "nextCategoryId": 13,
   "nextDocId": 20,
-  "_savedAt": 1796074419737,
+  "_savedAt": 1796074601107,
   "nextOrderId": 137,
   "nextQuoteId": 228,
   "nextItemId": 336,
