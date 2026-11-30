@@ -874,7 +874,7 @@
     {
       "id": 317,
       "phaseId": 65,
-      "categoryId": null,
+      "categoryId": 3,
       "name": "Extraction Fan Bathroom",
       "description": "Soler&Palau Silent 100",
       "link": "",
@@ -914,7 +914,7 @@
         }
       ],
       "documents": [],
-      "updatedAt": 1793961071813,
+      "updatedAt": 1796075159740,
       "changelog": [
         {
           "ts": 1793961061237,
@@ -8507,7 +8507,7 @@
   },
   "nextCategoryId": 13,
   "nextDocId": 20,
-  "_savedAt": 1796075155683,
+  "_savedAt": 1796075159740,
   "nextOrderId": 137,
   "nextQuoteId": 228,
   "nextItemId": 340,
