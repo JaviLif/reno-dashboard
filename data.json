@@ -220,7 +220,7 @@
           "orderDate": "2026-11-24",
           "unitPrice": 134.99,
           "qtyOrdered": 1,
-          "status": "ordered",
+          "status": "delivered",
           "shippingCost": 14.87,
           "qtyDelivered": 0,
           "deliveredDate": "",
@@ -232,8 +232,8 @@
         }
       ],
       "documents": [],
-      "updatedAt": 1795519063867,
-      "status": "ordered",
+      "updatedAt": 1796075225492,
+      "status": "delivered",
       "changelog": [
         {
           "ts": 1795519063867,
@@ -8437,7 +8437,7 @@
   },
   "nextCategoryId": 13,
   "nextDocId": 20,
-  "_savedAt": 1796075219543,
+  "_savedAt": 1796075225492,
   "nextOrderId": 137,
   "nextQuoteId": 228,
   "nextItemId": 340,
