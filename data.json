@@ -775,7 +775,7 @@
     {
       "id": 322,
       "phaseId": 81,
-      "categoryId": null,
+      "categoryId": 12,
       "name": "Gas and Electricity Contract",
       "description": "Borgsom",
       "link": "",
@@ -815,7 +815,7 @@
         }
       ],
       "documents": [],
-      "updatedAt": 1794485251502,
+      "updatedAt": 1796075250760,
       "changelog": [
         {
           "ts": 1794485251502,
@@ -8438,7 +8438,7 @@
   },
   "nextCategoryId": 13,
   "nextDocId": 20,
-  "_savedAt": 1796075237546,
+  "_savedAt": 1796075250760,
   "nextOrderId": 137,
   "nextQuoteId": 228,
   "nextItemId": 340,
