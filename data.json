@@ -156,7 +156,7 @@
     {
       "id": 333,
       "phaseId": 66,
-      "categoryId": null,
+      "categoryId": 7,
       "name": "Subsidie Gemeente Nieuw West",
       "description": "",
       "link": "",
@@ -178,7 +178,7 @@
       ],
       "orders": [],
       "documents": [],
-      "updatedAt": 1795817050872,
+      "updatedAt": 1796075237546,
       "changelog": [
         {
           "ts": 1795817050872,
@@ -8438,7 +8438,7 @@
   },
   "nextCategoryId": 13,
   "nextDocId": 20,
-  "_savedAt": 1796075233226,
+  "_savedAt": 1796075237546,
   "nextOrderId": 137,
   "nextQuoteId": 228,
   "nextItemId": 340,
