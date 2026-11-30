@@ -3926,33 +3926,6 @@
       "updatedAt": 1791136732011
     },
     {
-      "id": 260,
-      "phaseId": 78,
-      "categoryId": null,
-      "name": "Frame for window",
-      "description": "",
-      "link": "",
-      "qty": 1,
-      "unit": "",
-      "notes": "",
-      "quotes": [
-        {
-          "id": 146,
-          "name": "",
-          "unitPrice": 0,
-          "date": "",
-          "notes": "",
-          "link": "https://skylights1.nl/product/geisoleerde-opstand-calculator/?_gl=1*1hen89q*_up*MQ..*ir_ga*MTYyNDA0NzI5Ni4xNzg3NTkzOTU0*ir_ga_0JHEEE6YM4*czE3ODc1OTM5NTMkbzEkZzAkdDE3ODc1OTM5NTMkajYwJGwwJGgxNTY5NzkwMjI5",
-          "chosen": true,
-          "documents": [],
-          "supplier": "skylights1.nl"
-        }
-      ],
-      "orders": [],
-      "documents": [],
-      "status": "not-ordered"
-    },
-    {
       "id": 259,
       "phaseId": 60,
       "categoryId": 11,
@@ -8507,7 +8480,7 @@
   },
   "nextCategoryId": 13,
   "nextDocId": 20,
-  "_savedAt": 1796075159740,
+  "_savedAt": 1796075185781,
   "nextOrderId": 137,
   "nextQuoteId": 228,
   "nextItemId": 340,
