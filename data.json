@@ -980,7 +980,7 @@
     {
       "id": 315,
       "phaseId": 81,
-      "categoryId": null,
+      "categoryId": 8,
       "name": "PlafondLifter Huren",
       "description": "BoRent",
       "link": "",
@@ -1020,7 +1020,7 @@
         }
       ],
       "documents": [],
-      "updatedAt": 1795516968243,
+      "updatedAt": 1796075255309,
       "status": "delivered"
     },
     {
@@ -8438,7 +8438,7 @@
   },
   "nextCategoryId": 13,
   "nextDocId": 20,
-  "_savedAt": 1796075250760,
+  "_savedAt": 1796075255309,
   "nextOrderId": 137,
   "nextQuoteId": 228,
   "nextItemId": 340,
