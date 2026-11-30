@@ -1139,34 +1139,6 @@
       ]
     },
     {
-      "id": 312,
-      "phaseId": 32,
-      "categoryId": null,
-      "name": "Wireless Schakelaar diemmer",
-      "description": "Shhelly Dimmer",
-      "link": "",
-      "qty": 1,
-      "unit": "",
-      "notes": "",
-      "quotes": [
-        {
-          "id": 210,
-          "supplier": "",
-          "unitPrice": 29,
-          "date": "",
-          "notes": "",
-          "chosen": true,
-          "link": "https://www.robbshop.nl/shelly-dimmer-gen3-wifi-bluetooth-2-pack",
-          "documents": [],
-          "name": ""
-        }
-      ],
-      "orders": [],
-      "documents": [],
-      "updatedAt": 1792434174489,
-      "status": "not-ordered"
-    },
-    {
       "id": 311,
       "phaseId": 32,
       "categoryId": 3,
@@ -8535,7 +8507,7 @@
   },
   "nextCategoryId": 13,
   "nextDocId": 20,
-  "_savedAt": 1796075138328,
+  "_savedAt": 1796075145788,
   "nextOrderId": 137,
   "nextQuoteId": 228,
   "nextItemId": 340,
