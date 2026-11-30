@@ -1974,7 +1974,7 @@
     {
       "id": 295,
       "phaseId": 78,
-      "categoryId": null,
+      "categoryId": 10,
       "name": "video bitumen folding corners",
       "description": "",
       "link": "",
@@ -1995,7 +1995,7 @@
       ],
       "orders": [],
       "documents": [],
-      "updatedAt": 1790181045798,
+      "updatedAt": 1796075190778,
       "status": "not-ordered"
     },
     {
@@ -3742,33 +3742,6 @@
       ],
       "documents": [],
       "status": "delivered"
-    },
-    {
-      "id": 264,
-      "phaseId": 78,
-      "categoryId": null,
-      "name": "Roof",
-      "description": "",
-      "link": "",
-      "qty": 1,
-      "unit": "",
-      "notes": "",
-      "quotes": [
-        {
-          "id": 152,
-          "name": "",
-          "unitPrice": 0,
-          "date": "",
-          "notes": "",
-          "link": "https://dakraam.nl/assortiment/platdakramen/lichtstraat-60x60-cm/",
-          "chosen": true,
-          "documents": [],
-          "supplier": "dakraam.nl"
-        }
-      ],
-      "orders": [],
-      "documents": [],
-      "status": "not-ordered"
     },
     {
       "id": 263,
@@ -8480,7 +8453,7 @@
   },
   "nextCategoryId": 13,
   "nextDocId": 20,
-  "_savedAt": 1796075185781,
+  "_savedAt": 1796075190778,
   "nextOrderId": 137,
   "nextQuoteId": 228,
   "nextItemId": 340,
