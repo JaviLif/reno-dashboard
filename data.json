@@ -2017,7 +2017,7 @@
     {
       "id": 293,
       "phaseId": 79,
-      "categoryId": null,
+      "categoryId": 3,
       "name": "Battery",
       "description": "32 kW/h",
       "link": "",
@@ -2039,7 +2039,7 @@
       ],
       "orders": [],
       "documents": [],
-      "updatedAt": 1790082475650,
+      "updatedAt": 1796075196053,
       "status": "not-ordered"
     },
     {
@@ -8453,7 +8453,7 @@
   },
   "nextCategoryId": 13,
   "nextDocId": 20,
-  "_savedAt": 1796075190778,
+  "_savedAt": 1796075196053,
   "nextOrderId": 137,
   "nextQuoteId": 228,
   "nextItemId": 340,
