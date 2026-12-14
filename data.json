@@ -66,8 +66,17 @@
       "notes": "",
       "quotes": [],
       "orders": [],
-      "documents": [],
-      "updatedAt": 1797287525780
+      "documents": [
+        {
+          "id": 20,
+          "name": "as.192842982.pdf",
+          "type": "application/pdf",
+          "size": 6964064,
+          "ghPath": "quotes/as.192842982.pdf",
+          "uploadedDate": "2026-12-14"
+        }
+      ],
+      "updatedAt": 1797287536362
     },
     {
       "id": 335,
@@ -8452,8 +8461,8 @@
     "endDate": "2027-06-30"
   },
   "nextCategoryId": 13,
-  "nextDocId": 20,
-  "_savedAt": 1797287525781,
+  "nextDocId": 21,
+  "_savedAt": 1797287536362,
   "nextOrderId": 137,
   "nextQuoteId": 228,
   "nextItemId": 341,
