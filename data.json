@@ -8321,20 +8321,6 @@
       "updatedAt": 1791748076732
     },
     {
-      "id": 64,
-      "phaseId": 70,
-      "name": "Check position ventilation duct bathroom",
-      "start": "",
-      "end": "",
-      "status": "in-progress",
-      "assigneeIds": [],
-      "notes": "",
-      "parentTaskId": null,
-      "spaceIds": [],
-      "updatedAt": 1792327183733,
-      "kanbanOrder": 0
-    },
-    {
       "id": 23,
       "phaseId": 74,
       "name": "Build new walls",
@@ -8370,6 +8356,20 @@
       ],
       "updatedAt": 1792594892540,
       "kanbanOrder": 40
+    },
+    {
+      "id": 64,
+      "phaseId": 70,
+      "name": "Check position ventilation duct bathroom",
+      "start": "",
+      "end": "",
+      "status": "completed",
+      "assigneeIds": [],
+      "notes": "",
+      "parentTaskId": null,
+      "spaceIds": [],
+      "updatedAt": 1792327183733,
+      "kanbanOrder": 0
     },
     {
       "id": 14,
@@ -9211,7 +9211,7 @@
   },
   "nextCategoryId": 13,
   "nextDocId": 21,
-  "_savedAt": 1797368532859,
+  "_savedAt": 1797369171911,
   "nextOrderId": 163,
   "nextQuoteId": 231,
   "nextItemId": 344,
