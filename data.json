@@ -8177,21 +8177,6 @@
       "kanbanOrder": 100
     },
     {
-      "id": 61,
-      "phaseId": 32,
-      "name": "Choose plugs and switches",
-      "start": "",
-      "end": "",
-      "status": "planned",
-      "assigneeIds": [
-        4
-      ],
-      "notes": "",
-      "parentTaskId": null,
-      "spaceIds": [],
-      "updatedAt": 1791748076732
-    },
-    {
       "id": 64,
       "phaseId": 70,
       "name": "Check position ventilation duct bathroom",
@@ -8923,6 +8908,21 @@
       ]
     },
     {
+      "id": 61,
+      "phaseId": 32,
+      "name": "Choose plugs and switches",
+      "start": "",
+      "end": "",
+      "status": "completed",
+      "assigneeIds": [
+        4
+      ],
+      "notes": "",
+      "parentTaskId": null,
+      "spaceIds": [],
+      "updatedAt": 1791748076732
+    },
+    {
       "id": 62,
       "phaseId": 73,
       "name": "Renove toilette wall",
@@ -9215,7 +9215,7 @@
   },
   "nextCategoryId": 13,
   "nextDocId": 21,
-  "_savedAt": 1797369230543,
+  "_savedAt": 1797369233839,
   "nextOrderId": 163,
   "nextQuoteId": 231,
   "nextItemId": 344,
