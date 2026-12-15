@@ -8177,20 +8177,6 @@
       "kanbanOrder": 100
     },
     {
-      "id": 40,
-      "phaseId": 34,
-      "name": "Install Heat Pump Unit",
-      "start": "",
-      "end": "",
-      "status": "planned",
-      "assigneeIds": [],
-      "notes": "",
-      "subtasks": [],
-      "parentTaskId": null,
-      "spaceIds": [],
-      "kanbanOrder": 120
-    },
-    {
       "id": 46,
       "phaseId": 67,
       "name": "Stucken of walls under the old ceiling",
@@ -9200,6 +9186,21 @@
       "spaceIds": [],
       "kanbanOrder": 70,
       "updatedAt": 1797369200368
+    },
+    {
+      "id": 40,
+      "phaseId": 34,
+      "name": "Install Heat Pump Unit",
+      "start": "",
+      "end": "",
+      "status": "this-week",
+      "assigneeIds": [],
+      "notes": "",
+      "subtasks": [],
+      "parentTaskId": null,
+      "spaceIds": [],
+      "kanbanOrder": 120,
+      "updatedAt": 1797369210051
     }
   ],
   "nextTaskId": 77,
@@ -9213,7 +9214,7 @@
   },
   "nextCategoryId": 13,
   "nextDocId": 21,
-  "_savedAt": 1797369200368,
+  "_savedAt": 1797369210051,
   "nextOrderId": 163,
   "nextQuoteId": 231,
   "nextItemId": 344,
