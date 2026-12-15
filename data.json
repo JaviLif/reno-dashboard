@@ -8135,20 +8135,6 @@
       "kanbanOrder": 60
     },
     {
-      "id": 34,
-      "phaseId": 32,
-      "name": "Install electricity to HeatPump",
-      "start": "",
-      "end": "",
-      "status": "planned",
-      "assigneeIds": [],
-      "notes": "",
-      "subtasks": [],
-      "parentTaskId": null,
-      "spaceIds": [],
-      "kanbanOrder": 70
-    },
-    {
       "id": 26,
       "phaseId": 31,
       "name": "Install Kruipruimte insolation",
@@ -9199,6 +9185,21 @@
       "parentTaskId": null,
       "spaceIds": [],
       "updatedAt": 1797369196452
+    },
+    {
+      "id": 34,
+      "phaseId": 32,
+      "name": "Install electricity to HeatPump",
+      "start": "",
+      "end": "",
+      "status": "this-week",
+      "assigneeIds": [],
+      "notes": "",
+      "subtasks": [],
+      "parentTaskId": null,
+      "spaceIds": [],
+      "kanbanOrder": 70,
+      "updatedAt": 1797369200368
     }
   ],
   "nextTaskId": 77,
@@ -9212,7 +9213,7 @@
   },
   "nextCategoryId": 13,
   "nextDocId": 21,
-  "_savedAt": 1797369196452,
+  "_savedAt": 1797369200368,
   "nextOrderId": 163,
   "nextQuoteId": 231,
   "nextItemId": 344,
