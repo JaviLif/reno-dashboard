@@ -8321,43 +8321,6 @@
       "updatedAt": 1791748076732
     },
     {
-      "id": 23,
-      "phaseId": 74,
-      "name": "Build new walls",
-      "start": "",
-      "end": "",
-      "status": "in-progress",
-      "assignee": "",
-      "notes": "",
-      "assigneeIds": [],
-      "kanbanOrder": 40,
-      "subtasks": [],
-      "parentTaskId": null,
-      "spaceIds": [
-        1,
-        7,
-        9,
-        12
-      ],
-      "updatedAt": 1793047104299
-    },
-    {
-      "id": 71,
-      "phaseId": 70,
-      "name": "Make carves for electricity in bathroom",
-      "start": "",
-      "end": "",
-      "status": "in-progress",
-      "assigneeIds": [],
-      "notes": "",
-      "parentTaskId": null,
-      "spaceIds": [
-        7
-      ],
-      "updatedAt": 1792594892540,
-      "kanbanOrder": 40
-    },
-    {
       "id": 64,
       "phaseId": 70,
       "name": "Check position ventilation duct bathroom",
@@ -8575,6 +8538,43 @@
       ],
       "updatedAt": 1792148867392,
       "kanbanOrder": 30
+    },
+    {
+      "id": 23,
+      "phaseId": 74,
+      "name": "Build new walls",
+      "start": "",
+      "end": "",
+      "status": "completed",
+      "assignee": "",
+      "notes": "",
+      "assigneeIds": [],
+      "kanbanOrder": 40,
+      "subtasks": [],
+      "parentTaskId": null,
+      "spaceIds": [
+        1,
+        7,
+        9,
+        12
+      ],
+      "updatedAt": 1793047104299
+    },
+    {
+      "id": 71,
+      "phaseId": 70,
+      "name": "Make carves for electricity in bathroom",
+      "start": "",
+      "end": "",
+      "status": "completed",
+      "assigneeIds": [],
+      "notes": "",
+      "parentTaskId": null,
+      "spaceIds": [
+        7
+      ],
+      "updatedAt": 1792594892540,
+      "kanbanOrder": 40
     },
     {
       "notes": "",
@@ -9211,7 +9211,7 @@
   },
   "nextCategoryId": 13,
   "nextDocId": 21,
-  "_savedAt": 1797369171911,
+  "_savedAt": 1797369175517,
   "nextOrderId": 163,
   "nextQuoteId": 231,
   "nextItemId": 344,
