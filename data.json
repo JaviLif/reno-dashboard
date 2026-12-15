@@ -5649,7 +5649,7 @@
           "notes": "",
           "chosen": true,
           "documents": [],
-          "link": "https://www.groenehoedduurzaam.nl/indirect-gestookte-boiler-150l-digi.html",
+          "link": "https://www.groenehoedduurzaam.nl/wv15046srd.html?_gl=1*1htjzq6*_up*MQ..*_ga*MTYwMjg3MzQ3Ni4xNzk3MzY4MjY0*_ga_6MSMGH0WDL*czE3OTczNjgyNjMkbzEkZzAkdDE3OTczNjgyNjMkajYwJGwwJGg2MDMzNDY4OTc.",
           "shippingCost": 0,
           "name": ""
         }
@@ -5675,7 +5675,7 @@
       ],
       "documents": [],
       "status": "not-ordered",
-      "updatedAt": 1797368258892,
+      "updatedAt": 1797368432203,
       "changelog": [
         {
           "ts": 1797368258892,
@@ -9120,7 +9120,7 @@
   },
   "nextCategoryId": 13,
   "nextDocId": 21,
-  "_savedAt": 1797368258892,
+  "_savedAt": 1797368432203,
   "nextOrderId": 161,
   "nextQuoteId": 230,
   "nextItemId": 343,
