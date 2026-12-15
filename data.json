@@ -8121,20 +8121,6 @@
       ]
     },
     {
-      "id": 35,
-      "phaseId": 65,
-      "name": "Install tubing EXTERNAL (Supply + Extraction)",
-      "start": "",
-      "end": "",
-      "status": "planned",
-      "assigneeIds": [],
-      "notes": "Outside the roof/ Wall",
-      "subtasks": [],
-      "parentTaskId": null,
-      "spaceIds": [],
-      "kanbanOrder": 20
-    },
-    {
       "id": 20,
       "phaseId": 73,
       "name": "Remove CV kettel",
@@ -8430,6 +8416,20 @@
       ],
       "updatedAt": 1792088561035,
       "kanbanOrder": 10
+    },
+    {
+      "id": 35,
+      "phaseId": 65,
+      "name": "Install tubing EXTERNAL (Supply + Extraction)",
+      "start": "",
+      "end": "",
+      "status": "completed",
+      "assigneeIds": [],
+      "notes": "Outside the roof/ Wall",
+      "subtasks": [],
+      "parentTaskId": null,
+      "spaceIds": [],
+      "kanbanOrder": 20
     },
     {
       "id": 29,
@@ -9211,7 +9211,7 @@
   },
   "nextCategoryId": 13,
   "nextDocId": 21,
-  "_savedAt": 1797369182152,
+  "_savedAt": 1797369193100,
   "nextOrderId": 163,
   "nextQuoteId": 231,
   "nextItemId": 344,
