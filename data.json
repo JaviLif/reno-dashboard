@@ -78,7 +78,7 @@
       "orders": [
         {
           "id": 144,
-          "supplier": "",
+          "supplier": "Hornbach",
           "poNumber": "",
           "orderDate": "2026-12-15",
           "unitPrice": 91.54,
@@ -94,7 +94,7 @@
         }
       ],
       "documents": [],
-      "updatedAt": 1797367861308,
+      "updatedAt": 1797367876169,
       "changelog": [
         {
           "ts": 1797367861308,
@@ -110,7 +110,8 @@
           "oldBudget": 0,
           "newBudget": 91.54
         }
-      ]
+      ],
+      "status": "ordered"
     },
     {
       "id": 341,
@@ -8723,7 +8724,7 @@
   },
   "nextCategoryId": 13,
   "nextDocId": 21,
-  "_savedAt": 1797367861308,
+  "_savedAt": 1797367876169,
   "nextOrderId": 145,
   "nextQuoteId": 230,
   "nextItemId": 343,
