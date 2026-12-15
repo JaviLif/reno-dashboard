@@ -2731,12 +2731,36 @@
           "notes": "",
           "_quick": true,
           "documents": []
+        },
+        {
+          "id": 150,
+          "supplier": "",
+          "poNumber": "",
+          "orderDate": "2026-12-15",
+          "unitPrice": 65.8,
+          "qtyOrdered": 1,
+          "status": "delivered",
+          "shippingCost": 0,
+          "qtyDelivered": 1,
+          "deliveredDate": "2026-12-15",
+          "qtyReturned": 0,
+          "returnDate": "",
+          "returnReason": "",
+          "notes": "",
+          "_quick": true
         }
       ],
       "documents": [],
       "status": "delivered",
-      "updatedAt": 1795517120506,
+      "updatedAt": 1797368061423,
       "changelog": [
+        {
+          "ts": 1797368061423,
+          "oldSpent": 1365.54,
+          "newSpent": 1431.34,
+          "oldBudget": 30.55,
+          "newBudget": 30.55
+        },
         {
           "ts": 1795517120506,
           "oldSpent": 1148.52,
@@ -8851,8 +8875,8 @@
   },
   "nextCategoryId": 13,
   "nextDocId": 21,
-  "_savedAt": 1797368024368,
-  "nextOrderId": 150,
+  "_savedAt": 1797368061423,
+  "nextOrderId": 151,
   "nextQuoteId": 230,
   "nextItemId": 343,
   "_version": "dashboard-v1",
