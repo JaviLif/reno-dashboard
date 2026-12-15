@@ -5663,7 +5663,7 @@
           "unitPrice": 560,
           "qtyOrdered": 1,
           "status": "ordered",
-          "shippingCost": 0,
+          "shippingCost": 65,
           "qtyDelivered": 0,
           "deliveredDate": "",
           "qtyReturned": 0,
@@ -5674,8 +5674,15 @@
       ],
       "documents": [],
       "status": "ordered",
-      "updatedAt": 1797368460057,
+      "updatedAt": 1797368463688,
       "changelog": [
+        {
+          "ts": 1797368463688,
+          "oldSpent": 560,
+          "newSpent": 625,
+          "oldBudget": 627,
+          "newBudget": 627
+        },
         {
           "ts": 1797368460057,
           "oldSpent": 627,
@@ -9140,7 +9147,7 @@
   },
   "nextCategoryId": 13,
   "nextDocId": 21,
-  "_savedAt": 1797368460057,
+  "_savedAt": 1797368463688,
   "nextOrderId": 162,
   "nextQuoteId": 230,
   "nextItemId": 343,
