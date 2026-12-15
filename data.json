@@ -8750,6 +8750,22 @@
       "spaceIds": []
     },
     {
+      "id": 70,
+      "phaseId": 35,
+      "name": "Install heating matt",
+      "start": "",
+      "end": "",
+      "status": "completed",
+      "assigneeIds": [],
+      "notes": "",
+      "parentTaskId": null,
+      "spaceIds": [
+        12
+      ],
+      "updatedAt": 1791923572341,
+      "kanbanOrder": 80
+    },
+    {
       "id": 17,
       "phaseId": 62,
       "name": "Decide where electrical installation (Lights and sockets)",
@@ -8936,6 +8952,19 @@
       "notes": "",
       "parentTaskId": null,
       "spaceIds": []
+    },
+    {
+      "id": 56,
+      "phaseId": 32,
+      "name": "Helpers. To carve chanel on the wall for cables",
+      "start": "",
+      "end": "",
+      "status": "completed",
+      "assigneeIds": [],
+      "notes": "",
+      "parentTaskId": null,
+      "spaceIds": [],
+      "updatedAt": 1793047157490
     },
     {
       "id": 57,
@@ -9169,35 +9198,6 @@
       "notes": "",
       "parentTaskId": null,
       "spaceIds": []
-    },
-    {
-      "id": 70,
-      "phaseId": 35,
-      "name": "Install heating matt",
-      "start": "",
-      "end": "",
-      "status": "this-week",
-      "assigneeIds": [],
-      "notes": "",
-      "parentTaskId": null,
-      "spaceIds": [
-        12
-      ],
-      "updatedAt": 1791923572341,
-      "kanbanOrder": 80
-    },
-    {
-      "id": 56,
-      "phaseId": 32,
-      "name": "Helpers. To carve chanel on the wall for cables",
-      "start": "",
-      "end": "",
-      "status": "this-week",
-      "assigneeIds": [],
-      "notes": "",
-      "parentTaskId": null,
-      "spaceIds": [],
-      "updatedAt": 1793047157490
     }
   ],
   "nextTaskId": 77,
@@ -9211,7 +9211,7 @@
   },
   "nextCategoryId": 13,
   "nextDocId": 21,
-  "_savedAt": 1797369178363,
+  "_savedAt": 1797369182152,
   "nextOrderId": 163,
   "nextQuoteId": 231,
   "nextItemId": 344,
