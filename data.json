@@ -8177,20 +8177,6 @@
       "kanbanOrder": 100
     },
     {
-      "id": 39,
-      "phaseId": 34,
-      "name": "Intsall Piping fot HeatPump",
-      "start": "",
-      "end": "",
-      "status": "planned",
-      "assigneeIds": [],
-      "notes": "",
-      "subtasks": [],
-      "parentTaskId": null,
-      "spaceIds": [],
-      "kanbanOrder": 200
-    },
-    {
       "id": 51,
       "phaseId": 74,
       "name": "Check with Stuckador company",
@@ -9201,6 +9187,21 @@
       "spaceIds": [],
       "kanbanOrder": 120,
       "updatedAt": 1797369210051
+    },
+    {
+      "id": 39,
+      "phaseId": 34,
+      "name": "Intsall Piping fot HeatPump",
+      "start": "",
+      "end": "",
+      "status": "this-week",
+      "assigneeIds": [],
+      "notes": "",
+      "subtasks": [],
+      "parentTaskId": null,
+      "spaceIds": [],
+      "kanbanOrder": 200,
+      "updatedAt": 1797369216783
     }
   ],
   "nextTaskId": 77,
@@ -9214,7 +9215,7 @@
   },
   "nextCategoryId": 13,
   "nextDocId": 21,
-  "_savedAt": 1797369213986,
+  "_savedAt": 1797369216783,
   "nextOrderId": 163,
   "nextQuoteId": 231,
   "nextItemId": 344,
