@@ -1290,12 +1290,12 @@
           "qtyReturned": 0,
           "returnDate": "",
           "returnReason": "",
-          "notes": "",
+          "notes": "Reichelt",
           "_quick": true
         }
       ],
       "documents": [],
-      "updatedAt": 1797367683831,
+      "updatedAt": 1797367688677,
       "status": "delivered",
       "changelog": [
         {
@@ -8583,7 +8583,7 @@
   },
   "nextCategoryId": 13,
   "nextDocId": 21,
-  "_savedAt": 1797367683831,
+  "_savedAt": 1797367688677,
   "nextOrderId": 142,
   "nextQuoteId": 228,
   "nextItemId": 341,
