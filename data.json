@@ -1275,12 +1275,36 @@
           "returnReason": "",
           "notes": "Hornbach",
           "_quick": true
+        },
+        {
+          "id": 141,
+          "supplier": "",
+          "poNumber": "",
+          "orderDate": "2026-12-15",
+          "unitPrice": 30.58,
+          "qtyOrdered": 1,
+          "status": "delivered",
+          "shippingCost": 0,
+          "qtyDelivered": 1,
+          "deliveredDate": "2026-12-15",
+          "qtyReturned": 0,
+          "returnDate": "",
+          "returnReason": "",
+          "notes": "",
+          "_quick": true
         }
       ],
       "documents": [],
-      "updatedAt": 1797367673445,
+      "updatedAt": 1797367683831,
       "status": "delivered",
       "changelog": [
+        {
+          "ts": 1797367683831,
+          "oldSpent": 893.9599999999999,
+          "newSpent": 924.54,
+          "oldBudget": 170.63,
+          "newBudget": 170.63
+        },
         {
           "ts": 1797367575023,
           "oldSpent": 736.4699999999999,
@@ -8559,8 +8583,8 @@
   },
   "nextCategoryId": 13,
   "nextDocId": 21,
-  "_savedAt": 1797367673445,
-  "nextOrderId": 141,
+  "_savedAt": 1797367683831,
+  "nextOrderId": 142,
   "nextQuoteId": 228,
   "nextItemId": 341,
   "_version": "dashboard-v1",
