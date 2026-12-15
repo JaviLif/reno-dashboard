@@ -59,7 +59,7 @@
       "phaseId": 63,
       "categoryId": null,
       "name": "Stukadoor",
-      "description": "",
+      "description": "Stukadoor.nl",
       "link": "",
       "qty": 1,
       "unit": "",
@@ -67,7 +67,7 @@
       "quotes": [],
       "orders": [],
       "documents": [],
-      "updatedAt": 1797368503351
+      "updatedAt": 1797368512888
     },
     {
       "id": 342,
@@ -9162,7 +9162,7 @@
   },
   "nextCategoryId": 13,
   "nextDocId": 21,
-  "_savedAt": 1797368503351,
+  "_savedAt": 1797368512888,
   "nextOrderId": 162,
   "nextQuoteId": 230,
   "nextItemId": 344,
