@@ -8177,23 +8177,6 @@
       "kanbanOrder": 100
     },
     {
-      "id": 60,
-      "phaseId": 70,
-      "name": "Check for toilet and toilet buttons",
-      "start": "",
-      "end": "",
-      "status": "planned",
-      "assigneeIds": [
-        4
-      ],
-      "notes": "",
-      "parentTaskId": null,
-      "spaceIds": [
-        7
-      ],
-      "updatedAt": 1791748044407
-    },
-    {
       "id": 61,
       "phaseId": 32,
       "name": "Choose plugs and switches",
@@ -9202,6 +9185,23 @@
       "spaceIds": [],
       "kanbanOrder": 200,
       "updatedAt": 1797369216783
+    },
+    {
+      "id": 60,
+      "phaseId": 70,
+      "name": "Check for toilet and toilet buttons",
+      "start": "",
+      "end": "",
+      "status": "this-week",
+      "assigneeIds": [
+        4
+      ],
+      "notes": "",
+      "parentTaskId": null,
+      "spaceIds": [
+        7
+      ],
+      "updatedAt": 1791748044407
     }
   ],
   "nextTaskId": 77,
@@ -9215,7 +9215,7 @@
   },
   "nextCategoryId": 13,
   "nextDocId": 21,
-  "_savedAt": 1797369223008,
+  "_savedAt": 1797369230543,
   "nextOrderId": 163,
   "nextQuoteId": 231,
   "nextItemId": 344,
