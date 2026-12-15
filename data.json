@@ -75,10 +75,34 @@
           "name": "Hornbach"
         }
       ],
-      "orders": [],
+      "orders": [
+        {
+          "id": 144,
+          "supplier": "",
+          "poNumber": "",
+          "orderDate": "2026-12-15",
+          "unitPrice": 91.54,
+          "qtyOrdered": 1,
+          "status": "ordered",
+          "shippingCost": 0,
+          "qtyDelivered": 0,
+          "deliveredDate": "",
+          "qtyReturned": 0,
+          "returnDate": "",
+          "returnReason": "",
+          "notes": ""
+        }
+      ],
       "documents": [],
-      "updatedAt": 1797367854882,
+      "updatedAt": 1797367861308,
       "changelog": [
+        {
+          "ts": 1797367861308,
+          "oldSpent": 0,
+          "newSpent": 91.54,
+          "oldBudget": 91.54,
+          "newBudget": 91.54
+        },
         {
           "ts": 1797367848133,
           "oldSpent": 0,
@@ -8699,8 +8723,8 @@
   },
   "nextCategoryId": 13,
   "nextDocId": 21,
-  "_savedAt": 1797367854882,
-  "nextOrderId": 144,
+  "_savedAt": 1797367861308,
+  "nextOrderId": 145,
   "nextQuoteId": 230,
   "nextItemId": 343,
   "_version": "dashboard-v1",
