@@ -4957,7 +4957,7 @@
           "supplier": "",
           "poNumber": "",
           "orderDate": "2026-11-17",
-          "unitPrice": 507.18,
+          "unitPrice": 1248.68,
           "qtyOrdered": 1,
           "status": "delivered",
           "shippingCost": 0,
@@ -4991,8 +4991,15 @@
       ],
       "documents": [],
       "status": "delivered",
-      "updatedAt": 1794916105391,
+      "updatedAt": 1797368024368,
       "changelog": [
+        {
+          "ts": 1797368024368,
+          "oldSpent": 824.96,
+          "newSpent": 1566.46,
+          "oldBudget": 0,
+          "newBudget": 0
+        },
         {
           "ts": 1794916105391,
           "oldSpent": 898.78,
@@ -8844,7 +8851,7 @@
   },
   "nextCategoryId": 13,
   "nextDocId": 21,
-  "_savedAt": 1797367983781,
+  "_savedAt": 1797368024368,
   "nextOrderId": 150,
   "nextQuoteId": 230,
   "nextItemId": 343,
