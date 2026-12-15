@@ -64,10 +64,28 @@
       "qty": 1,
       "unit": "",
       "notes": "",
-      "quotes": [],
+      "quotes": [
+        {
+          "id": 229,
+          "supplier": "",
+          "unitPrice": 91.54,
+          "date": "",
+          "notes": "",
+          "chosen": true
+        }
+      ],
       "orders": [],
       "documents": [],
-      "updatedAt": 1797367843804
+      "updatedAt": 1797367848133,
+      "changelog": [
+        {
+          "ts": 1797367848133,
+          "oldSpent": 0,
+          "newSpent": 0,
+          "oldBudget": 0,
+          "newBudget": 91.54
+        }
+      ]
     },
     {
       "id": 341,
@@ -8680,9 +8698,9 @@
   },
   "nextCategoryId": 13,
   "nextDocId": 21,
-  "_savedAt": 1797367843804,
+  "_savedAt": 1797367848133,
   "nextOrderId": 144,
-  "nextQuoteId": 229,
+  "nextQuoteId": 230,
   "nextItemId": 343,
   "_version": "dashboard-v1",
   "phases": [
