@@ -8177,19 +8177,6 @@
       "kanbanOrder": 100
     },
     {
-      "id": 46,
-      "phaseId": 67,
-      "name": "Stucken of walls under the old ceiling",
-      "start": "",
-      "end": "",
-      "status": "planned",
-      "assigneeIds": [],
-      "notes": "",
-      "parentTaskId": null,
-      "spaceIds": [],
-      "kanbanOrder": 130
-    },
-    {
       "id": 39,
       "phaseId": 34,
       "name": "Intsall Piping fot HeatPump",
@@ -8792,6 +8779,19 @@
       ]
     },
     {
+      "id": 46,
+      "phaseId": 67,
+      "name": "Stucken of walls under the old ceiling",
+      "start": "",
+      "end": "",
+      "status": "completed",
+      "assigneeIds": [],
+      "notes": "",
+      "parentTaskId": null,
+      "spaceIds": [],
+      "kanbanOrder": 130
+    },
+    {
       "id": 13,
       "phaseId": 61,
       "name": "Call with Rene",
@@ -9214,7 +9214,7 @@
   },
   "nextCategoryId": 13,
   "nextDocId": 21,
-  "_savedAt": 1797369210051,
+  "_savedAt": 1797369213986,
   "nextOrderId": 163,
   "nextQuoteId": 231,
   "nextItemId": 344,
