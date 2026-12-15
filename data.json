@@ -8177,20 +8177,6 @@
       "kanbanOrder": 100
     },
     {
-      "id": 58,
-      "phaseId": 67,
-      "name": "Helpers. Remove paper wall all rooms",
-      "start": "",
-      "end": "",
-      "status": "planned",
-      "assigneeIds": [],
-      "notes": "",
-      "parentTaskId": null,
-      "spaceIds": [
-        14
-      ]
-    },
-    {
       "id": 60,
       "phaseId": 70,
       "name": "Check for toilet and toilet buttons",
@@ -8926,6 +8912,20 @@
       "updatedAt": 1793047160683
     },
     {
+      "id": 58,
+      "phaseId": 67,
+      "name": "Helpers. Remove paper wall all rooms",
+      "start": "",
+      "end": "",
+      "status": "completed",
+      "assigneeIds": [],
+      "notes": "",
+      "parentTaskId": null,
+      "spaceIds": [
+        14
+      ]
+    },
+    {
       "id": 59,
       "phaseId": 80,
       "name": "Helpers. Install double beam underconstruction ceiling on window area",
@@ -9215,7 +9215,7 @@
   },
   "nextCategoryId": 13,
   "nextDocId": 21,
-  "_savedAt": 1797369219356,
+  "_savedAt": 1797369223008,
   "nextOrderId": 163,
   "nextQuoteId": 231,
   "nextItemId": 344,
