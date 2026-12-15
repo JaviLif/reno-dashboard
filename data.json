@@ -8121,21 +8121,6 @@
       ]
     },
     {
-      "id": 20,
-      "phaseId": 73,
-      "name": "Remove CV kettel",
-      "start": "",
-      "end": "",
-      "status": "planned",
-      "assignee": "",
-      "notes": "",
-      "assigneeIds": [],
-      "kanbanOrder": 60,
-      "subtasks": [],
-      "parentTaskId": null,
-      "spaceIds": []
-    },
-    {
       "id": 66,
       "phaseId": 78,
       "name": "Bitumen video corners",
@@ -9198,6 +9183,22 @@
       "notes": "",
       "parentTaskId": null,
       "spaceIds": []
+    },
+    {
+      "id": 20,
+      "phaseId": 73,
+      "name": "Remove CV kettel",
+      "start": "",
+      "end": "",
+      "status": "this-week",
+      "assignee": "",
+      "notes": "",
+      "assigneeIds": [],
+      "kanbanOrder": 60,
+      "subtasks": [],
+      "parentTaskId": null,
+      "spaceIds": [],
+      "updatedAt": 1797369196452
     }
   ],
   "nextTaskId": 77,
@@ -9211,7 +9212,7 @@
   },
   "nextCategoryId": 13,
   "nextDocId": 21,
-  "_savedAt": 1797369193100,
+  "_savedAt": 1797369196452,
   "nextOrderId": 163,
   "nextQuoteId": 231,
   "nextItemId": 344,
