@@ -1273,12 +1273,12 @@
           "qtyReturned": 0,
           "returnDate": "",
           "returnReason": "",
-          "notes": "",
+          "notes": "Hornbach",
           "_quick": true
         }
       ],
       "documents": [],
-      "updatedAt": 1797367575023,
+      "updatedAt": 1797367673445,
       "status": "delivered",
       "changelog": [
         {
@@ -8559,7 +8559,7 @@
   },
   "nextCategoryId": 13,
   "nextDocId": 21,
-  "_savedAt": 1797367646889,
+  "_savedAt": 1797367673445,
   "nextOrderId": 141,
   "nextQuoteId": 228,
   "nextItemId": 341,
