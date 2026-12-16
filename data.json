@@ -1198,12 +1198,36 @@
           "notes": "",
           "_quick": true,
           "documents": []
+        },
+        {
+          "id": 164,
+          "supplier": "",
+          "poNumber": "",
+          "orderDate": "2026-12-16",
+          "unitPrice": 40.91,
+          "qtyOrdered": 1,
+          "status": "delivered",
+          "shippingCost": 0,
+          "qtyDelivered": 1,
+          "deliveredDate": "2026-12-16",
+          "qtyReturned": 0,
+          "returnDate": "",
+          "returnReason": "",
+          "notes": "",
+          "_quick": true
         }
       ],
       "documents": [],
-      "updatedAt": 1796075155683,
+      "updatedAt": 1797457068197,
       "status": "delivered",
       "changelog": [
+        {
+          "ts": 1797457068197,
+          "oldSpent": 140.78,
+          "newSpent": 181.69,
+          "oldBudget": 0,
+          "newBudget": 0
+        },
         {
           "ts": 1793715990780,
           "oldSpent": 0,
@@ -6916,7 +6940,8 @@
           "returnDate": "",
           "returnReason": "",
           "notes": "Beugel",
-          "_quick": true
+          "_quick": true,
+          "documents": []
         }
       ],
       "quotes": [
@@ -9249,8 +9274,8 @@
   },
   "nextCategoryId": 13,
   "nextDocId": 21,
-  "_savedAt": 1797380467209,
-  "nextOrderId": 164,
+  "_savedAt": 1797457068197,
+  "nextOrderId": 165,
   "nextQuoteId": 231,
   "nextItemId": 344,
   "_version": "dashboard-v1",
