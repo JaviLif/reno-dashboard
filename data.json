@@ -1230,12 +1230,12 @@
           "qtyReturned": 0,
           "returnDate": "",
           "returnReason": "",
-          "notes": "",
+          "notes": "Tameson. 3 way Valve",
           "_quick": true
         }
       ],
       "documents": [],
-      "updatedAt": 1797458114329,
+      "updatedAt": 1797458122341,
       "status": "delivered",
       "changelog": [
         {
@@ -9298,7 +9298,7 @@
   },
   "nextCategoryId": 13,
   "nextDocId": 21,
-  "_savedAt": 1797458114329,
+  "_savedAt": 1797458122341,
   "nextOrderId": 166,
   "nextQuoteId": 231,
   "nextItemId": 344,
