@@ -1247,12 +1247,12 @@
           "qtyReturned": 0,
           "returnDate": "",
           "returnReason": "",
-          "notes": "",
+          "notes": "Sanispecials ",
           "_quick": true
         }
       ],
       "documents": [],
-      "updatedAt": 1797458368080,
+      "updatedAt": 1797458381095,
       "status": "delivered",
       "changelog": [
         {
@@ -9322,7 +9322,7 @@
   },
   "nextCategoryId": 13,
   "nextDocId": 21,
-  "_savedAt": 1797458368080,
+  "_savedAt": 1797458381095,
   "nextOrderId": 167,
   "nextQuoteId": 231,
   "nextItemId": 344,
