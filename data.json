@@ -1215,12 +1215,36 @@
           "returnReason": "",
           "notes": "Manifold Amazon",
           "_quick": true
+        },
+        {
+          "id": 165,
+          "supplier": "",
+          "poNumber": "",
+          "orderDate": "2026-12-16",
+          "unitPrice": 116.27,
+          "qtyOrdered": 1,
+          "status": "delivered",
+          "shippingCost": 0,
+          "qtyDelivered": 1,
+          "deliveredDate": "2026-12-16",
+          "qtyReturned": 0,
+          "returnDate": "",
+          "returnReason": "",
+          "notes": "",
+          "_quick": true
         }
       ],
       "documents": [],
-      "updatedAt": 1797457129783,
+      "updatedAt": 1797458114329,
       "status": "delivered",
       "changelog": [
+        {
+          "ts": 1797458114329,
+          "oldSpent": 181.69,
+          "newSpent": 297.96,
+          "oldBudget": 0,
+          "newBudget": 0
+        },
         {
           "ts": 1797457068197,
           "oldSpent": 140.78,
@@ -9274,8 +9298,8 @@
   },
   "nextCategoryId": 13,
   "nextDocId": 21,
-  "_savedAt": 1797457129783,
-  "nextOrderId": 165,
+  "_savedAt": 1797458114329,
+  "nextOrderId": 166,
   "nextQuoteId": 231,
   "nextItemId": 344,
   "_version": "dashboard-v1",
