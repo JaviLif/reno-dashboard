@@ -6954,34 +6954,6 @@
       "updatedAt": 1797380457151
     },
     {
-      "status": "not-ordered",
-      "link": "",
-      "description": "",
-      "id": 113,
-      "documents": [],
-      "unit": "pcs",
-      "phaseId": 34,
-      "categoryId": 3,
-      "quotes": [
-        {
-          "unitPrice": 1000,
-          "id": 17,
-          "notes": "",
-          "chosen": true,
-          "supplier": "Classifier estimate",
-          "date": "2026-07-04",
-          "documents": [],
-          "link": "",
-          "shippingCost": 0,
-          "name": "Classifier estimate"
-        }
-      ],
-      "orders": [],
-      "qty": 1,
-      "notes": "",
-      "name": "Extras, Glue, Material (Heat Pump)"
-    },
-    {
       "name": "Tools Extras (MVHR)",
       "notes": "",
       "qty": 1,
@@ -9277,7 +9249,7 @@
   },
   "nextCategoryId": 13,
   "nextDocId": 21,
-  "_savedAt": 1797380457151,
+  "_savedAt": 1797380467209,
   "nextOrderId": 164,
   "nextQuoteId": 231,
   "nextItemId": 344,
