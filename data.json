@@ -1264,12 +1264,12 @@
           "qtyReturned": 0,
           "returnDate": "",
           "returnReason": "",
-          "notes": "",
+          "notes": "Technim. Safety Valve, one way valve etc..",
           "_quick": true
         }
       ],
       "documents": [],
-      "updatedAt": 1797458453048,
+      "updatedAt": 1797458470662,
       "status": "delivered",
       "changelog": [
         {
@@ -9346,7 +9346,7 @@
   },
   "nextCategoryId": 13,
   "nextDocId": 21,
-  "_savedAt": 1797458453048,
+  "_savedAt": 1797458470662,
   "nextOrderId": 168,
   "nextQuoteId": 231,
   "nextItemId": 344,
