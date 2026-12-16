@@ -1249,12 +1249,36 @@
           "returnReason": "",
           "notes": "Sanispecials Expansion Velsel",
           "_quick": true
+        },
+        {
+          "id": 167,
+          "supplier": "",
+          "poNumber": "",
+          "orderDate": "2026-12-16",
+          "unitPrice": 301.23,
+          "qtyOrdered": 1,
+          "status": "delivered",
+          "shippingCost": 0,
+          "qtyDelivered": 1,
+          "deliveredDate": "2026-12-16",
+          "qtyReturned": 0,
+          "returnDate": "",
+          "returnReason": "",
+          "notes": "",
+          "_quick": true
         }
       ],
       "documents": [],
-      "updatedAt": 1797458394533,
+      "updatedAt": 1797458453048,
       "status": "delivered",
       "changelog": [
+        {
+          "ts": 1797458453048,
+          "oldSpent": 391.46,
+          "newSpent": 692.69,
+          "oldBudget": 0,
+          "newBudget": 0
+        },
         {
           "ts": 1797458368080,
           "oldSpent": 297.96,
@@ -9322,8 +9346,8 @@
   },
   "nextCategoryId": 13,
   "nextDocId": 21,
-  "_savedAt": 1797458394533,
-  "nextOrderId": 167,
+  "_savedAt": 1797458453048,
+  "nextOrderId": 168,
   "nextQuoteId": 231,
   "nextItemId": 344,
   "_version": "dashboard-v1",
