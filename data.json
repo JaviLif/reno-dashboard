@@ -6915,7 +6915,7 @@
           "qtyReturned": 0,
           "returnDate": "",
           "returnReason": "",
-          "notes": "",
+          "notes": "Beugel",
           "_quick": true
         }
       ],
@@ -6935,7 +6935,7 @@
       ],
       "notes": "",
       "name": "Tools (Heat Pump)",
-      "status": "not-ordered",
+      "status": "delivered",
       "link": "",
       "phaseId": 34,
       "unit": "pcs",
@@ -6951,7 +6951,7 @@
           "newBudget": 1000
         }
       ],
-      "updatedAt": 1797380451614
+      "updatedAt": 1797380457151
     },
     {
       "status": "not-ordered",
@@ -9277,7 +9277,7 @@
   },
   "nextCategoryId": 13,
   "nextDocId": 21,
-  "_savedAt": 1797380451614,
+  "_savedAt": 1797380457151,
   "nextOrderId": 164,
   "nextQuoteId": 231,
   "nextItemId": 344,
